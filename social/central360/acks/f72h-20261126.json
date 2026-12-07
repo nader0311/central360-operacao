@@ -2,24 +2,24 @@
   "schema_version": 1,
   "post_id": "f72h-20261126",
   "fingerprint": "07983586eb683bf5a38ac6798b01b14f6599cabf6517edf7d8278e5cd4208a04",
-  "status": "SCHEDULED",
-  "updated_at": "2026-11-26T13:04:00-03:00",
+  "status": "PUBLISHED",
+  "updated_at": "2026-12-07T11:02:15-03:00",
   "publication_date": "2026-11-26T16:00:00-03:00",
   "networks": {
     "instagram": {
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metricool_id": "443331821",
-      "public_url": null
+      "public_url": "https://www.instagram.com/reel/DgN0XZjoKZ9/"
     },
     "tiktok": {
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metricool_id": "443331923",
-      "public_url": null
+      "public_url": "https://www.tiktok.com/@dinheiroorganizado360/video/7712557797308697862?utm_campaign=tt4d_open_api&utm_source=awwuexz91plpu87c"
     },
     "facebook": {
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metricool_id": "443331996",
-      "public_url": null
+      "public_url": "https://www.facebook.com/reel/1496868155647268/"
     }
   }
 }
