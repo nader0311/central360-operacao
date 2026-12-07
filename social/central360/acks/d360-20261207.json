@@ -10,6 +10,11 @@
       "status": "SCHEDULED",
       "metricool_id": "457878761",
       "public_url": null
+    },
+    "tiktok": {
+      "status": "SCHEDULED",
+      "metricool_id": "457878914",
+      "public_url": null
     }
   }
 }
