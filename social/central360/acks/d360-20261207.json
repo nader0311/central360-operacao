@@ -2,7 +2,7 @@
   "schema_version": 1,
   "post_id": "d360-20261207",
   "fingerprint": "8af898c5765761eb0b6df7d9f2134cbc29ad1c8a8221214055f5d74e01cbd4fa",
-  "status": "PARTIAL",
+  "status": "SCHEDULED",
   "updated_at": "2026-12-07T11:55:24-03:00",
   "publication_date": "2026-12-09T11:00:00-03:00",
   "networks": {
@@ -14,6 +14,11 @@
     "tiktok": {
       "status": "SCHEDULED",
       "metricool_id": "457878914",
+      "public_url": null
+    },
+    "facebook": {
+      "status": "SCHEDULED",
+      "metricool_id": "457879098",
       "public_url": null
     }
   }
