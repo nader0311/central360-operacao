@@ -2,14 +2,14 @@
   "schema_version": 1,
   "post_id": "d360-20261207",
   "fingerprint": "8af898c5765761eb0b6df7d9f2134cbc29ad1c8a8221214055f5d74e01cbd4fa",
-  "status": "SCHEDULED",
-  "updated_at": "2026-12-07T11:55:24-03:00",
+  "status": "PARTIAL",
+  "updated_at": "2026-12-09T13:02:24-03:00",
   "publication_date": "2026-12-09T11:00:00-03:00",
   "networks": {
     "instagram": {
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metricool_id": "457878761",
-      "public_url": null
+      "public_url": "https://www.instagram.com/p/DguwFi3jbpP/"
     },
     "tiktok": {
       "status": "SCHEDULED",
